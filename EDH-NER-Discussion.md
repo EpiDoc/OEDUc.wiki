@@ -2,7 +2,6 @@
 
 1. **Method 1:** Strip XML from content of div[type=edition]/ab
     import os, xml etree, beautifulsoup
-
 1a. **Method 2:** Tokenize everything and run a different NER process
 
 
