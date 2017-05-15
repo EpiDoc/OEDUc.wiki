@@ -45,4 +45,4 @@ Get a list of EDH text id and EDH geo id.
 And once we get the list:
 	1. We parse it. 
 	2. Geo data alignment between the EDH geo id and the TM geo ids. 
-Make EDH more visible in a future work. 
+Make EDH more visible in future work. 
