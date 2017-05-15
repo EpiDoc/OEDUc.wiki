@@ -1,3 +1,2 @@
 **Participants**: ...
 
-Script to extract inscription from XML and strip out XML tags: https://github.com/EpiDoc/OEDUc/blob/master/ExtractInscriptionTextFromEDHXML_V1_20170515.py
