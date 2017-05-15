@@ -2,24 +2,24 @@
 
 Pelagios implementation of EDH data. 
 
-The RDF that EDH use just points to Geo-names. Can we link those with Pleaides?
+The RDF that EDH uses just points to Geo-names. Can we link those with Pleaides?
 Integration of Trimegistos with Peripleo maps. 
 Could we do the same with EDH?
-Pelagios is a kind of portal website that refers you to other gazetteers so if one of the gazetteers makes any change, then these changes should be applied in pelagios. 
+Pelagios is a kind of portal website (aggregator) that refers you to other gazetteers so if one of the gazetteers makes any change, then these changes should be applied in pelagios. 
 
 	• Data disambiguation and mapping. 
 		○ Download the data and see what things can be linked together. 
-		○ Alignment with Trimegistos collections. 
-		○ Map philology in the map --> Name entity recognition. 
+		○ Alignment with Trimegistos collections.  
 		
 TM geo: gazetteer with more than 50,000 names from Antiquity aligned with Pleaides, Wikipedia or any possible ID.
-Since the Linked Past conference they have been trying to align with Pelagios. It has happened with 10,000. 
-How can we know receive the links from the other gazetteers. You use the Trimegistos ID as identifier and then you receive the information of all the other identifiers. 
+Since the Linked Past conference TM has been trying to align with Pelagios. It has happened with 10,000. 
+How can we now receive the links from the other gazetteers? 
+Maybe using the Trimegistos ID as identifier then you can receive the information of all the other identifiers. 
 EDH has created geo Ids and aligned them to Pelagios. 
 
 How can you get back from Pelagios the links to other gazetteers? 
 
-Script that goes to Pelagios and receive the URIs to the other gazetteers for the TM place name. 
+Script that goes to Pelagios to receive the URIs to the other gazetteers for the TM place name. 
 For Londinium for example, Tm has many EDH ids (places were inscriptions have been found).
 Use Pelagios as an aggregator?
 
