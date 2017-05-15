@@ -1,0 +1,3 @@
+**Participants**: Orla Murphy, Valeria Vitale, Paula Granados, Franco Luciani, Charlotte Tupman, Thomas Kollatz, Franziska Weise, Emilia Mataix, Hugh Cayless, Tim Hill
+
+...
