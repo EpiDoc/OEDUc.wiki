@@ -1,9 +1,10 @@
 **Participants**: Orla Myrphy, Sarah Middle, Simona Stoyanova, Núria Garcia Casacuberta
 
-1. **Method 1:** Strip XML from content of div[type=edition]/ab
+1. Work to be done on XML documents:
+    a. **Method 1:** Strip XML from content of div[type=edition]/ab and run NER on plain text
     import os, xml etree, beautifulsoup
 
-1a. **Method 2:** Tokenize everything and run a different NER process
+    b. **Method 2:** Tokenize everything and run NER process on tokens
 
 
 2. Run NER process for method 1: 
