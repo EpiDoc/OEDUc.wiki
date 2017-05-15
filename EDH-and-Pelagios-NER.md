@@ -1,4 +1,4 @@
-**Participants**: Orla Myrphy, Sarah Middle, Simona Stoyanova, Núria Garcia Casacuberta
+**Participants**: Orla Murphy, Sarah Middle, Simona Stoyanova, Núria Garcia Casacuberta
 
 1. Work to be done on XML documents:
 
