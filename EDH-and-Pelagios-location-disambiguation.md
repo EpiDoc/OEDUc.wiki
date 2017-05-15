@@ -1,5 +1,4 @@
-**Participants**: Paula Granados, Valeria Vitale, Franco , Angie Lumezeanu, 
-
+**Participants**: Paula Granados, Valeria Vitale, Franco , Angie Lumezeanu, Thomas Kollatz, Hugh Cayless, Tim Hill.
 Pelagios implementation of EDH data. 
 
 The RDF that EDH uses just points to Geo-names. Can we link those with Pleaides?
