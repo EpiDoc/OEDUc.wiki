@@ -1,1 +1,3 @@
+**Participants**:  Sarah Middle, Angie Lumezeanu, Simona Stoyanova
+
 ...
