@@ -9,6 +9,7 @@
         - compare to EDH photos to avoid duplication
 
 
+
 2. Image metadata (future work)
 
     a. embed metadata into images where open access certain
