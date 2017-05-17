@@ -8,8 +8,10 @@
     b. **Method 2:** Tokenize everything and run NER process on tokens
 
 
-2. Run NER process for method 1: 
+2. Run NER process for **method 1**: 
+
     a. Sunoikisis NER I class (https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Named-Entity-Extraction-I)
+
     b. Sunoikisis NER II class (https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Named-Entity-Extraction-II)
 
 
