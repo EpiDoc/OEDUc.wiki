@@ -15,3 +15,6 @@ This one-day workshop, or “unconference,” held at the Institute of Classical
 4. [EDH and SNAP:DRGN mapping](https://github.com/EpiDoc/OEDUc/wiki/EDH-and-SNAP:DRGN-mapping)
 5. [EDH and Pelagios NER](https://github.com/EpiDoc/OEDUc/wiki/EDH-and-Pelagios-NER)
 6. [EDH and Pelagios location disambiguation](https://github.com/EpiDoc/OEDUc/wiki/EDH-and-Pelagios-location-disambiguation)
+
+###### Working Group
+7. [Exist-db mashup application](Exist-db-mashup-App)
