@@ -4,17 +4,12 @@ This one-day workshop, or “unconference,” held at the Institute of Classical
 
 #### First meeting (London, May 15, 2017)
 
-###### Morning
+###### Working groups
 
 1. [Disambiguating EDH person RDF](https://github.com/EpiDoc/OEDUc/wiki/Disambiguating-EDH-person-RDF)
 2. [Epigraphic ontology](https://github.com/EpiDoc/OEDUc/wiki/Epigraphic-ontology)
 3. [Images and image metadata](https://github.com/EpiDoc/OEDUc/wiki/Images-and-image-metadata)
-
-###### Afternoon
-
 4. [EDH and SNAP:DRGN mapping](https://github.com/EpiDoc/OEDUc/wiki/EDH-and-SNAP:DRGN-mapping)
 5. [EDH and Pelagios NER](https://github.com/EpiDoc/OEDUc/wiki/EDH-and-Pelagios-NER)
 6. [EDH and Pelagios location disambiguation](https://github.com/EpiDoc/OEDUc/wiki/EDH-and-Pelagios-location-disambiguation)
-
-###### Working Group
 7. [Exist-db mashup application](Exist-db-mashup-App)
