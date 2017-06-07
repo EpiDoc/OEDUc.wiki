@@ -1,7 +1,7 @@
 **Participants**:  Sarah Middle, Angie Lumezeanu, Simona Stoyanova
 
  
-This working group discussed the issues of copyright, metadata formats, image extraction and licence transparency. We attempted to track down copyright information on images in EDH (complex problem but we could start with the EDH images in the EAGLE MediaWiki (https://wiki.eagle-network.eu/wiki/Main_Page)), download images in bulk, and explored the possibility of embedding metadata in the images in IPTC format.
+This working group discussed the issues of copyright, metadata formats, image extraction and licence transparency. We attempted to track down copyright information on images in EDH (complex problem but we could start with the EDH images in the [EAGLE MediaWiki](https://wiki.eagle-network.eu/wiki/Main_Page)), download images in bulk, and explored the possibility of embedding metadata in the images in IPTC format.
 
 
 1. Downloading images
