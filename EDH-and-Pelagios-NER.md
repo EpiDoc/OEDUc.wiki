@@ -1,5 +1,7 @@
 **Participants**: Orla Murphy, Sarah Middle, Simona Stoyanova, Núria Garcia Casacuberta
 
+The aim of this group was to use Named Entity Recognition (NER) on the text of inscriptions from the Epigraphic Database Heidelberg (EDH) to identify placenames, which could then be linked to their equivalent terms in the Pleiades gazetteer and thereby integrated with Pelagios Commons.
+
 1. Work to be done on XML documents:
 
     a. **Method 1:** Strip XML from content of div[type=edition]/ab and run NER on plain text
