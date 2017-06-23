@@ -1,4 +1,4 @@
-**Working group:** Gabriel Bodard, Paula Granados, Timothy Hill, Gethin Rees, Simona Stoyanova, Valeria Vitale, Polina Yordanova
+**Working group:** Gabriel Bodard, Paula Granados García, Timothy Hill, Gethin Rees, Simona Stoyanova, Valeria Vitale, Polina Yordanova; plus in the afternoon: Maria Baramova, Grigor Boykov, Dimitar Illiev.
 
 **Problem**
 
