@@ -19,4 +19,4 @@ This one-day workshop, or “unconference,” held at the Institute of Classical
 
 #### Working group started June 23, 2017
 
-1. [Connections between LAWD domains](https://github.com/EpiDoc/OEDUc/wiki/conections-between-lawd-domains)
+1. [Connections between LAWD domains](https://github.com/EpiDoc/OEDUc/wiki/Connections-between-LAWD-Domains)
