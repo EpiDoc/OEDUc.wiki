@@ -12,18 +12,22 @@ The main issue would be that a name search is both problematic (different spelli
 
 We considered a follow-up hackathon to actually try to implement this, perhaps based on the modified Recogito code created by the Tudor Letters project.
 
- - features for a prosoporecogito
+ - features for a "prosoporecogito"
 
 	* limiting by date: based on doc metadata/based on text entry
-	*    - -   by place: based on string/uri search
-	*    - -   by place: based on doc metadata?
-	*    - -   by coordinates: based on places in same doc, + extrapolated from uri in prosopography
+	* limiting by place: based on string/uri search
+	* limiting by place: based on doc metadata?
+	* limiting by coordinates: based on places in same doc, + extrapolated from uri in prosopography
 	* limiting by source/prosopography: e.g. only Wikidata; only LGPN
 	* filtering based on SNAP data model
 	* search by parentage
 
  - people for a hackathon
+	* TH + GR to hack
+	* GB + VV + ? with specs/desiderata
+	* Ruth + Sebastian (Tudor Letters)?
+	* Rainer
+	* Others from LP WG?
 
  - occasions for hackathon
-
-	Jul 24-6?
+	* adjacent to Linked Pasts WG? (c. Jul 24-6?)
