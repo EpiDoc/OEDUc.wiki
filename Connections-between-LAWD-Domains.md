@@ -11,3 +11,19 @@ After some discussion of using dates (GB argued for numerical expression for sim
 The main issue would be that a name search is both problematic (different spellings, alphabets, etc.) and inadequate (thousands of people are likely to exist for relatively common names), so we would need to implement search filtering by place, date, titles, and ideally also standard identifiers (PIR/PBW/Wikidata/etc.).
 
 We considered a follow-up hackathon to actually try to implement this, perhaps based on the modified Recogito code created by the Tudor Letters project.
+
+ - features for a prosoporecogito
+
+	* limiting by date: based on doc metadata/based on text entry
+	*    - -   by place: based on string/uri search
+	*    - -   by place: based on doc metadata?
+	*    - -   by coordinates: based on places in same doc, + extrapolated from uri in prosopography
+	* limiting by source/prosopography: e.g. only Wikidata; only LGPN
+	* filtering based on SNAP data model
+	* search by parentage
+
+ - people for a hackathon
+
+ - occasions for hackathon
+
+	Jul 24-6?
