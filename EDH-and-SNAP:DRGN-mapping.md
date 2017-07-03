@@ -6,7 +6,7 @@
 
 1. We propose that EDH split the current person references in edh_people.rdf into: (a) one lawd:Person, which has the properties for name, gender, status, membership, and hasAttestation, and (b) one lawd:PersonAttestation, which has properties dct:Source (which points to the URI for the inscription itself) and lawd:Citation. Date and location etc. can then be derived from the inscription (which is where they belong).
 2. A few observations:
-    1. `Lawd:PersonalName` is a class, not a property. The property for a personal name is `foaf:name`
+    1. `Lawd:PersonalName` is a class, not a property. The recommended property for a personal name is `foaf:name`
     2. the language tag for Latin should be `@la` (not lat)
     3. there are currently thousands of empty strings tagged as Greek
     4. Nomisma date properties cannot be used on person, because the definition is inappropriate (and unclear)
