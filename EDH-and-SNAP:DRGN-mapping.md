@@ -9,6 +9,6 @@
     1. the language tag for Latin should be `@la` (not lat)
     2. there are currently thousands of empty strings tagged as Greek
     3. Nomisma date properties cannot be used on person, because the definition is inappropriate (and unclear)
-    4. As documented, nomisma data properties refer only to numismatic dates, not epigraphic (I would request a modification to their documentation for this)
+    4. As documented, nomisma date properties refer only to numismatic dates, not epigraphic (I would request a modification to their documentation for this)
     5. the D-N.B ontology for gender is inadequate (which is partly why SNAP has avoided tagging gender so far); a better ontology may be found, but I would suggest plain text values for now
     6. to the person record, above, we could then add `dct:identifier` with the PIR number (further [disambiguation](https://github.com/EpiDoc/OEDUc/wiki/Disambiguating-EDH-person-RDF) to follow)
