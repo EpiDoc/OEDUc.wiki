@@ -20,3 +20,7 @@ This one-day workshop, or “unconference,” held at the Institute of Classical
 #### Working group started June 23, 2017
 
 1. [Connections between LAWD domains](https://github.com/EpiDoc/OEDUc/wiki/Connections-between-LAWD-Domains)
+
+#### Linked Pasts/People hack sprint July 26, 2017
+
+1. [SNAP:DRGN integration for Recogito](https://github.com/EpiDoc/OEDUc/wiki/SNAP:DRGN-integration-for-Recogito)
