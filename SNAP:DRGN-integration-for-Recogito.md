@@ -4,7 +4,7 @@
 
 **Agenda:**
 
-This one day event will bring together a group of developers and scholars with a view to creating a prototype implementation of the [Recogito](http://recogito.pelagios.org/) geo-annotation tool for tagging and identifying person-references in target texts. ...
+This one day event will bring together a group of developers and scholars with a view to creating a prototype implementation of the [Recogito](http://recogito.pelagios.org/) geo-annotation tool for tagging and identifying person-references in target texts. We need to decide on the databases and data-formats that this implementation will recognise/require.
 
 Some desiderata for such an interface were discussed at the [second unconference day](https://github.com/EpiDoc/OEDUc/wiki/Connections-between-LAWD-Domains), but the basic idea is:
 
