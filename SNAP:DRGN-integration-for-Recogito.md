@@ -1,6 +1,13 @@
 **Hack day:** July 26, 2017 (Institute of Classical Studies, London)
 
-**Participants:* Gabriel Bodard, Timothy Hill, Rainer Simon, Valeria Vitale
+**Participants:** Gabriel Bodard, Timothy Hill, Rainer Simon, Valeria Vitale
 
 **Agenda:**
 
+This one day event will bring together a group of developers and scholars with a view to creating a prototype implementation of the [Recogito](http://recogito.pelagios.org/) geo-annotation tool for tagging and identifying person-references in target texts. Some desiderata for such an interface were discussed at the [second unconference day](https://github.com/EpiDoc/OEDUc/wiki/Connections-between-LAWD-Domains), but the basic idea is:
+
+1. Recogito currently enables the annotation of a text of image fragment with a place, person, or event reference, but only the place annotations allow disambiguation. (A search interface attempts to identify placenames in Pleiades, Geonames, and the other gazetteers known to Pelagios Commons.) Person and event have no search or disambiguation features because Pelagios does not know of any gazetteers in those areas.
+2. It would be very useful, and in out opinion possible, to enable person disambiguation along the same lines, either by allowing the user to enter a person URI (Wikidata, VIAF, etc.) manually, or by searching in the [SNAP:DRGN](http://snapdrgn.net/) triplestore in the same way that the Pelagios place data is queried.
+3. Unlike for places, a simple string search for personal names would be almost useless for person-data, since homonyms are in the thousands rather than the at most dozens with places. A person-search feature would therefore have to involve at least a couple other fields of disambiguating information (place, date, titulature, etc.).
+4. An incomplete and imperfect implementation would already be better than none at all.
+5. Being able to search across only limited databases of person data (e.g. persons in Wikipedia) would be the most useful thing for using Recogito in pedagogical settings.
