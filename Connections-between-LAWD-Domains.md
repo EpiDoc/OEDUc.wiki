@@ -1,3 +1,5 @@
+**First meeting:** Friday, June 23, 2017 (Instutute of Classical Studies, London)
+
 **Working group:** Gabriel Bodard, Paula Granados García, Timothy Hill, Gethin Rees, Simona Stoyanova, Valeria Vitale, Polina Yordanova; plus in the afternoon: Maria Baramova, Grigor Boykov, Dimitar Illiev.
 
 **Problem**
