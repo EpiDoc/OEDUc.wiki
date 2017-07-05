@@ -26,9 +26,11 @@ We considered a follow-up hackathon to actually try to implement this, perhaps b
 
  - people for a hackathon
 	* TH + GR to hack
-	* GB + VV + ? with specs/desiderata
-	* Ruth + Sebastian (Tudor Letters)?
+	* GB + VV with specs/desiderata
 	* Rainer
+	* Faith?
+	* Ruth + Sebastian (Tudor Letters)?
+	* Jonathan/Philip (from BHO)?
 	* Others from LP WG?
 
  - occasions for hackathon
