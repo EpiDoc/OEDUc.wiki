@@ -1,6 +1,6 @@
 **Hack day:** Thursday, July 27, 2017 (Institute of Classical Studies, London)
 
-**Participants:** Gabriel Bodard, Timothy Hill, Rainer Simon, Valeria Vitale
+**Participants:** Jonathan Blaney (IHR, British History Online), Gabriel Bodard (ICS, SNAP), Timothy Hill (EDL, Linked Pasts), Rainer Simon (Recogito, Linked Pasts), Valeria Vitale (ICS, Linked Pasts)
 
 **Agenda:**
 
