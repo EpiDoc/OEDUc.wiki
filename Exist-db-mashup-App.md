@@ -4,13 +4,11 @@ This is a test app built from the [exist-db](http://exist-db.org/exist/apps/home
 
 The app uses different data sources with different methods to bring together useful resources for an epigraphic corpus.
 
-Code, without data, has been copied to
-https://github.com/EpiDoc/OEDUc/pull/1
-and is awaiting for merge
+https://github.com/EpiDoc/OEDUc/tree/master/oeduc-0.2
 
-Visible, with data from EDH dumps at 
+Visible, with sample data from EDH dumps at 
 
-http://betamasaheft.aai.uni-hamburg.de:8080/exist/apps/OEDUc/
+http://betamasaheft.eu:8080/exist/apps/OEDUc/
 
 ## Preliminary twicks to the data included:
 - adding an xml:id to the text element to speed up retrival of items in exist. (the xquery doing this is in the AddIdToTextElement.xql file)
