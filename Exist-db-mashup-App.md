@@ -18,6 +18,7 @@ http://betamasaheft.aai.uni-hamburg.de:8080/exist/apps/OEDUc/
 
 ## The features
 - In the list view you can select an item. Each item can be edited normally (create, update, delete)
+- Although it is slightly contradictory to the workflow inside the app, for demonstration purposes now there is also a collection linked with a webhook to the EpiDoc/workshopdata repository here. This means, if you push an EpiDoc XML file with the specifications above to the app, it will be pushed to the live application and be immediately visible and searchable
 - The editor that updates files reproduces in simple XSLT a part of the Leiden+ logic and conventions for you to enter data or update existing data. It validates the data after performing the changes against the tei-epidoc.rng schema. Plan is to have it validate before it does the real changes.
 - The search simply searches in a number of indexed elements. It is not a full text index. There are also range indexes set to speed up the queries beside the other indexes shipped with exist.
 - You can create a new entry with the leiden plus editor and save it. it will be first validated and in case is not ok you are pointed to the problems. Here I did not yet have times to add the vocabularies and update the editor.
