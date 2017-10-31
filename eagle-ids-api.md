@@ -19,41 +19,41 @@ These lists have been converted from csv, stored and indexed in existDB as files
 Further lists can be fed to the app as a simple upload and are indexed automatically becoming immediately available. Off course this needs not to be limited to EAGLE CP data.
 
 For example this query
-http://betamasaheft.aai.uni-hamburg.de/api/eagle/290111
+http://betamasaheft.eu/api/eagle/290111
 
 takes a TM id and returns the corresponding ids from the lists of ids I have. 
 It can take a parameter **source** with the following values: 
 - *tm* (default when nothing specified), *edh*, *edr*, *edcs*, *he* or *edb*. the other values are not specified because the list I have are based on comparison with EDH, not to trismegistos.
 this means that 
 
-http://betamasaheft.aai.uni-hamburg.de/api/eagle/HD059005?source=edh 
+http://betamasaheft.eu/api/eagle/HD059005?source=edh 
 
 or
 
-http://betamasaheft.aai.uni-hamburg.de/api/eagle/06000002?source=edcs
+http://betamasaheft.eu/api/eagle/06000002?source=edcs
 
 will give the same response.
 
 If you want the response in XML instead of JSON you can specify /xml/ as in the following example.The format of the response is the one used by DNet for EAGLE.
 
-http://betamasaheft.aai.uni-hamburg.de/api/eagle/xml/EDR078902?source=edr
+http://betamasaheft.eu/api/eagle/xml/EDR078902?source=edr
 
 specifying uri instead of xml will return json with the full uri instead of just the ids.
 
-http://betamasaheft.aai.uni-hamburg.de/api/eagle/uri/EDR078902?source=edr
+http://betamasaheft.eu/api/eagle/uri/EDR078902?source=edr
 
 also the complete paginated lists are available in JSON or XML:
 
-http://betamasaheft.aai.uni-hamburg.de/api/eagleids
-http://betamasaheft.aai.uni-hamburg.de/api/eagleids/xml
+http://betamasaheft.eu/api/eagleids
+http://betamasaheft.eu/api/eagleids/xml
 
 here one can use a parameter **start** to navigate the paginated results. It will return any way 100 results at a time. 
 
 Since EDCS has 491518 TMids, but I have in total in these list 494740 different TMids, there is also the possibility to query a list of all TMids assigned to EAGLE data.
 
-http://betamasaheft.aai.uni-hamburg.de/api/eagle/ALLTMids
+http://betamasaheft.eu/api/eagle/ALLTMids
 
 a test list for one partner data, not yet parametrized is also available here
 
-http://betamasaheft.aai.uni-hamburg.de/api/edhids
+http://betamasaheft.eu/api/edhids
 
