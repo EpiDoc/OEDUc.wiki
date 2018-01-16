@@ -1,6 +1,6 @@
 **Participants**: Orla Murphy, Valeria Vitale, Paula Granados, Franco Luciani, Charlotte Tupman, Thomas Kollatz, Franziska Weise, Emilia Mataix, Hugh Cayless, Tim Hill.
 
-### Notes from the session in June:
+### Notes from the session in May 2016:
 - Ontologies conversation. 
 - What ontology are they already using? 
 - Look at the Nomisma vocabulary and see what may work or not. 
