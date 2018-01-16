@@ -1,9 +1,10 @@
 **Participants**: Orla Murphy, Valeria Vitale, Paula Granados, Franco Luciani, Charlotte Tupman, Thomas Kollatz, Franziska Weise, Emilia Mataix, Hugh Cayless, Tim Hill.
 
-Ontologies conversation. 
-What ontology are they already using? 
-Look at the Nomisma vocabulary and see what may work or not. 
-The ontology they have so far doesn't cover all the information. Implementation. 
+**Notes from the session in June:**
+- Ontologies conversation. 
+- What ontology are they already using? 
+- Look at the Nomisma vocabulary and see what may work or not. 
+- The ontology they have so far doesn't cover all the information. Implementation. 
 
 1. Identification of the gaps. 
 2. What could we use from Nomisma. 
@@ -12,7 +13,7 @@ The ontology they have so far doesn't cover all the information. Implementation.
 5. Try to build up something flexible and generic. 
 6. Epidoc Epigraphic documents in TEI XML 
 
-Main categories:
+**Main categories:**
 
 Content: 
 * Person data
