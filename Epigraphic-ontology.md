@@ -1,6 +1,6 @@
 **Participants**: Orla Murphy, Valeria Vitale, Paula Granados, Franco Luciani, Charlotte Tupman, Thomas Kollatz, Franziska Weise, Emilia Mataix, Hugh Cayless, Tim Hill.
 
-**Notes from the session in June:**
+### Notes from the session in June:
 - Ontologies conversation. 
 - What ontology are they already using? 
 - Look at the Nomisma vocabulary and see what may work or not. 
@@ -13,7 +13,7 @@
 5. Try to build up something flexible and generic. 
 6. Epidoc Epigraphic documents in TEI XML 
 
-**Main categories:**
+Main categories:
 
 Content: 
 * Person data
@@ -33,3 +33,12 @@ Content:
   * Place of origin
   * Find spot
   * Where it is now
+
+### Valeria's report on the May discussion:
+
+* See document at https://docs.google.com/document/d/1lMWm1KWzY8_2h9U6ksisnbRH4-K-C31nLOohgwS_W-E
+
+
+### Some suggestions for future action:
+
+* See spreadsheet at https://docs.google.com/spreadsheets/d/1MrYro-wGhq210R_A0STdxxOXpnS4yqUJpADEegxm9wc
