@@ -13,3 +13,7 @@ Some desiderata for such an interface were discussed at the [second unconference
 3. Unlike for places, a simple string search for personal names would be almost useless for person-data, since homonyms are in the thousands rather than the at most dozens with places. A person-search feature would therefore have to involve at least a couple other fields of disambiguating information (place, date, titulature, etc.).
 4. An incomplete and imperfect implementation would already be a useful starting point for further development and would better highlight user needs, desiderata and specific challenges.
 5. Being able to search across only limited databases of person data (e.g. persons in Wikipedia) would be the most useful application of this feature in Recogito within pedagogical contexts.
+
+**Outcomes:**
+
+1. We created a fork of the [Recogito](https://github.com/pelagios/recogito2) codebase, under the title **[ProsopoCogito](https://github.com/DigiClass/ProsopoCogito)**, in the DigiClass organisation in Github. Some recognition of SNAP:DRGN data headings is implemented, and some sample data was added, but more work needs to be done.
