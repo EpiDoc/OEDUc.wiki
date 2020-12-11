@@ -16,4 +16,6 @@ Some desiderata for such an interface were discussed at the [second unconference
 
 **Outcomes:**
 
-1. We created a fork of the [Recogito](https://github.com/pelagios/recogito2) codebase, under the title **[ProsopoCogito](https://github.com/DigiClass/ProsopoCogito)**, in the DigiClass organisation in Github. Some recognition of SNAP:DRGN data headings is implemented, and some sample data was added, but more work needs to be done.
+1. We created a fork of the [Recogito](https://github.com/pelagios/recogito2) codebase, under the title **[ProsopoCogito](https://github.com/DigiClass/ProsopoCogito)**, in the DigiClass organisation in Github.
+1. Code enhancements were by Rainer Simon and Gethin Rees, and [sample person-data](https://raw.githubusercontent.com/DigiClass/ProsopoCogito/master/public/people/test-snap.json) provided by Gabriel Bodard and Jonathan Blaney.
+1. Some recognition of SNAP:DRGN data headings is implemented, but more work needs to be done. Volunteers welcome!
