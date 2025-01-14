@@ -36,9 +36,9 @@ Content:
 
 ### Valeria's report on the May discussion:
 
-* See document at https://goo.gl/4Wm4Bx
+* See document at [Epigraphic Ontology WG](https://docs.google.com/document/d/1lMWm1KWzY8_2h9U6ksisnbRH4-K-C31nLOohgwS_W-E)
 
 
 ### Some suggestions for future action:
 
-* See spreadsheet at https://goo.gl/FT7JQw
+* See spreadsheet at [Epigraphic ontology hack](https://docs.google.com/spreadsheets/d/1MrYro-wGhq210R_A0STdxxOXpnS4yqUJpADEegxm9wc)
